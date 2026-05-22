@@ -2,7 +2,7 @@ import db from "../config/db.js";
 
 
 // GET ITEMS
-const getItems = async (req, res) => {
+export const getItems = async (req, res) => {
 
     try {
 
@@ -37,7 +37,7 @@ const getItems = async (req, res) => {
 
 
 // ADD ITEM
-const addItem = async (req, res) => {
+export const addItem = async (req, res) => {
 
     try {
 
@@ -61,7 +61,7 @@ const addItem = async (req, res) => {
 
 };
 
-const deleteItem = async(req,res) => {
+export const deleteItem = async(req,res) => {
     const {id} = req.params;
     try {
         const sql = "delete from item where id = ?";
@@ -72,9 +72,3 @@ const deleteItem = async(req,res) => {
     }
 }
 
-
-export {
-    getItems,
-    addItem,
-    deleteItem
-};
